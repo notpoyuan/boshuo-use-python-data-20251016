@@ -1,0 +1,11 @@
+user_id,recency,frequency,monetary,added_to_cart,clicked,device,source
+new_user_1,75,2,557.5,0,0,desktop,EDM
+new_user_2,13,9,600.32,1,1,mobile,ads
+new_user_3,32,4,523.48,0,0,desktop,EDM
+new_user_4,87,3,603.08,1,1,mobile,organic
+new_user_5,60,1,425.35,0,1,desktop,EDM
+new_user_6,15,7,543.68,0,0,desktop,ads
+new_user_7,66,7,662.03,1,0,mobile,organic
+new_user_8,68,5,581.78,0,1,mobile,ads
+new_user_9,47,2,546.35,1,0,desktop,EDM
+new_user_10,70,1,491.29,0,0,desktop,EDM

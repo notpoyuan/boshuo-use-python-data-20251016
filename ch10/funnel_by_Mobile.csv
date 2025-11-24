@@ -1,0 +1,6 @@
+﻿event_type,Users,Step Conversion Rate,Overall Conversion Rate,Drop-off Count,Drop-off Rate
+visit,81,,1.0,,
+view_product,63,0.778,0.778,18.0,0.222
+add_to_cart,33,0.524,0.407,30.0,0.476
+checkout,14,0.424,0.173,19.0,0.576
+payment_success,4,0.286,0.049,10.0,0.714

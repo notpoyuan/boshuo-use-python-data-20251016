@@ -1,0 +1,13 @@
+﻿short_path,frequency
+visit > visit > visit,21
+visit > search > visit,15
+visit > add_to_cart > checkout,9
+visit > visit > view_product,8
+visit > visit > search,8
+visit > view_product > add_to_cart,7
+visit > add_to_cart > remove_from_cart,7
+visit > view_product > visit,6
+visit > add_to_cart > visit,6
+visit > search > view_product,6
+visit > visit > add_to_cart,6
+visit > view_product > search,1
