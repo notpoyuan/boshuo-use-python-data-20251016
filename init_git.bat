@@ -1,56 +1,5 @@
 @echo off
 REM ========================================
-REM ªì©l¤Æ Git ­Ü®w
-REM ========================================
-git init
-
-REM ========================================
-REM ³]©w Git ¨Ï¥ÎªÌ¸ê°T¡]½Ğ¦Û¦æ­×§ï¡^
-REM ­Y¤w³]©w¹L¥i¸õ¹L¡A³oÃä·|¨C¦¸³£³]©w
-REM ========================================
-git config user.name "notpoyuan"
-git config user.email "awayschool@gmail.com"
-
-REM ========================================
-REM «Ø¥ß README.md¡]¥i¿ï¡^
-REM ¦pªG¤w¦s¦b´N²¤¹L
-REM ========================================
-IF NOT EXIST README.md (
-    echo # boshuo-use-python-data-20251016 > README.md
-)
-
-REM ========================================
-REM ·s¼W©Ò¦³ÀÉ®×¨ì Git ¼È¦s°Ï
-REM ========================================
-git add .
-
-REM ========================================
-REM ´£¥æ²Ä¤@¦¸ª©¥»
-REM ========================================
-git commit -m "Initial commit: «Ø¥ß¸ê®Æ§¨»P README"
-
-REM ========================================
-REM ³]©w main ¬°¥D¤À¤ä¡]Á×§K¿ù»~¡^
-REM ========================================
-git branch -M main
-
-REM ========================================
-REM ³]©w»·ºİ GitHub ­Ü®w
-REM ¦pªG¤w³]©w¹L¡A·|¥X¿ù¡A©Ò¥H¥Î±ø¥ó§PÂ_²¤¹L
-REM ========================================
-git remote get-url origin >nul 2>&1
-IF ERRORLEVEL 1 (
-    git remote add origin https://github.com/notpoyuan/boshuo-use-python-data-20251016.git
-) ELSE (
-    echo ¤w³]©w¹L origin »·ºİ¡A²¤¹L·s¼W¡C
-)
-
-REM ========================================
-REM ±À°e¨ì GitHub ¥D¤À¤ä (main)
-REM ========================================
-git push -u origin main
-
-REM ========================================
-REM ¼È°±µe­±¡AÅı¨Ï¥ÎªÌ¬İ¨ìµ²ªG
+REM åˆå§‹åŒ– Git å€‰åº«
 REM ========================================
 pause
